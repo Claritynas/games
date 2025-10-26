@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOKOLO Games Tournament</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" xintegrity="sha512-Fo3Kdfw2C7Lh4T3jFmG5iO5fJ6lM/6r6c+S5Q8z5w5v5l5i5t5u5v5x5y5z5a5b5c5d5e5f5g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Navbar --><nav class="navbar">
+        <div class="container">
+          
+            <a href="#" class="nav-logo">SOKOLO<span>GAMES</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#teams">Teams & Players</a></li>
+                <li><a href="#fixtures">Fixtures & Results</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMobileMenu()">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+        <div class="mobile-nav-menu">
+            <a href="#home" onclick="toggleMobileMenu()">Home</a>
+            <a href="#teams" onclick="toggleMobileMenu()">Teams & Players</a>
+            <a href="#fixtures" onclick="toggleMobileMenu()">Fixtures & Results</a>
+            <a href="#gallery" onclick="toggleMobileMenu()">Gallery</a>
+            <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Home) --><section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>SOKOLO GAMES TOURNAMENT</h1>
+            <p>Join the ultimate battle for glory! Compete against the best teams, showcase your skills, and claim your place as a champion.</p>
+            <div class="tournament-details">
+                <div class="detail-item">
+                    <strong>21st December 2025</strong>
+                    <span>Start Date</span>
+                </div>
+                <div class="detail-item">
+                    <strong>₵50</strong>
+                    <span>Registration Fee</span>
+                </div>
+                <div class="detail-item">
+                    <strong>₵1000</strong>
+                    <span>Grand Prize</span>
+                </div>
+            </div>
+            <a href="#contact" class="btn-primary">REGISTER NOW</a>
+        </div>
+    </section>
+
+    <!-- Why Join Section (from Image 1) --><section class="section-padded">
+        <div class="container">
+            <h2 class="section-title">Why Join SOKOLO Game?</h2>
+            <div class="info-boxes">
+                <div class="info-box">
+                    <i class="fas fa-users-crown"></i> <!-- Placeholder icon, replace with specific if needed --><h3>Elite Competition</h3>
+                    <p>Challenge top-tier players and prove your team's dominance in a high-stakes environment.</p>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Amazing Prizes</h3>
+                    <p>Compete for substantial cash prizes, exclusive gear, and bragging rights as the SOKOLO champion.</p>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Professional Setup</h3>
+                    <p>Experience seamless gameplay with our state-of-the-art infrastructure and dedicated support staff.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teams & Players Section --><section id="teams">
+        <div class="container">
+            <h2 class="section-title">Participating Teams & Players</h2>
+            <div class="team-grid">
+                <!-- Example Team Card --><div class="team-card">
+                    <img src="https://placehold.co/80x80/007BFF/FFFFFF?text=TF" alt="Team Force Logo" class="team-logo">
+                    <h3>Team Force</h3>
+                    <ul class="player-list">
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=P1" alt="Player 1 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>John Doe</strong>
+                                <span>Captain / Attacker</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=P2" alt="Player 2 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Jane Smith</strong>
+                                <span>Defender</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=P3" alt="Player 3 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Mike Johnson</strong>
+                                <span>Midfielder</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Dragon Force --><div class="team-card">
+                    <img src="https://placehold.co/80x80/FF0000/FFFFFF?text=DF" alt="Dragon Force Logo" class="team-logo">
+                    <h3>Dragon Force</h3>
+                    <ul class="player-list">
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=D1" alt="Player D1 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Liu Kang</strong>
+                                <span>Leader / Mage</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=D2" alt="Player D2 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Sonia Blade</strong>
+                                <span>Assassin</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=D3" alt="Player D3 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Sub-Zero</strong>
+                                <span>Support</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Shadow Ninjas --><div class="team-card">
+                    <img src="https://placehold.co/80x80/333333/FFFFFF?text=SN" alt="Shadow Ninjas Logo" class="team-logo">
+                    <h3>Shadow Ninjas</h3>
+                    <ul class="player-list">
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=S1" alt="Player S1 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Hanzo Hasashi</strong>
+                                <span>Strategist</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=S2" alt="Player S2 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Kenshi Takahashi</strong>
+                                <span>Frontline</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=S3" alt="Player S3 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Mileena</strong>
+                                <span>Off-lane</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Neo Guardians --><div class="team-card">
+                    <img src="https://placehold.co/80x80/FF8C00/FFFFFF?text=NG" alt="Neo Guardians Logo" class="team-logo">
+                    <h3>Neo Guardians</h3>
+                    <ul class="player-list">
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=N1" alt="Player N1 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Sarah Connor</strong>
+                                <span>Sniper</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=N2" alt="Player N2 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>Kyle Reese</strong>
+                                <span>Scout</span>
+                            </div>
+                        </li>
+                        <li class="player-item">
+                            <img src="https://placehold.co/40x40/4c566a/e5e9f0?text=N3" alt="Player N3 Photo" class="player-photo">
+                            <div class="player-info">
+                                <strong>T-800</strong>
+                                <span>Tank</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fixtures & Results Section --><section id="fixtures">
+        <div class="container">
+            <h2 class="section-title">Fixtures & Results</h2>
+            <div class="fixtures-grid">
+                <!-- Example Fixture Card - Upcoming --><div class="fixture-card">
+                    <h3>Match 1</h3>
+                    <div class="match-details">
+                        <div class="team-vs">
+                            <img src="https://placehold.co/60x60/007BFF/FFFFFF?text=TF" alt="Team Force Logo">
+                            <span>Team Force</span>
+                        </div>
+                        <span class="vs-text">VS</span>
+                        <div class="team-vs">
+                            <img src="https://placehold.co/60x60/FF0000/FFFFFF?text=DF" alt="Dragon Force Logo">
+                            <span>Dragon Force</span>
+                        </div>
+                    </div>
+                    <div class="match-info">
+                        <p>Date: 21 Dec 2025</p>
+                        <p>Time: 10:00 AM GMT</p>
+                        <p>Venue: Online Arena</p>
+                        <p class="status">Status: Upcoming</p>
+                        <p class="score">Score: -</p>
+                    </div>
+                </div>
+                <!-- Example Fixture Card - Live --><div class="fixture-card">
+                    <h3>Match 2</h3>
+                    <div class="match-details">
+                        <div class="team-vs">
+                            <img src="https://placehold.co/60x60/333333/FFFFFF?text=SN" alt="Shadow Ninjas Logo">
+                            <span>Shadow Ninjas</span>
+                        </div>
+                        <span class="vs-text">VS</span>
+                        <div class="team-vs">
+                            <img src="https://placehold.co/60x60/FF8C00/FFFFFF?text=NG" alt="Neo Guardians Logo">
+                            <span>Neo Guardians</span>
+                        </div>
+                    </div>
+                    <div class="match-info">
+                        <p>Date: 21 Dec 2025</p>
+                        <p>Time: 12:00 PM GMT</p>
+                        <p>Venue: Online Arena</p>
+                        <p class="status" style="color: #FF4500;">Status: LIVE!</p>
+                        <p class="score">Score: 1 - 0</p>
+                    </div>
+                </div>
+                <!-- Example Fixture Card - Completed --><div class="fixture-card">
+                    <h3>Match 3</h3>
+                    <div class="match-details">
+                        <div class="team-vs">
+                            <img src="https://placehold.co/60x60/007BFF/FFFFFF?text=TF" alt="Team Force Logo">
+                            <span>Team Force</span>
+                        </div>
+                        <span class="vs-text">VS</span>
+                        <div class="team-vs">
+                            <img src="https://placehold.co/60x60/333333/FFFFFF?text=SN" alt="Shadow Ninjas Logo">
+                            <span>Shadow Ninjas</span>
+                        </div>
+                    </div>
+                    <div class="match-info">
+                        <p>Date: 20 Dec 2025</p>
+                        <p>Time: 08:00 PM GMT</p>
+                        <p>Venue: Online Arena</p>
+                        <p class="status" style="color: #32CD32;">Status: Completed</p>
+                        <p class="score">Score: 2 - 1</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section --><section id="gallery">
+        <div class="container">
+            <h2 class="section-title">Tournament Highlights</h2>
+            <div class="gallery-grid">
+                <!-- Image 1 --><div class="gallery-item">
+                    <video controls src="https://www.w3schools.com/html/mov_bbb.mp4" poster="https://placehold.co/400x200/222222/FFFFFF?text=Match+Highlights"></video>
+                    <div class="caption">Opening Ceremony - Grand Kick-off!</div>
+                </div>
+                <!-- Video 1 --><div class="gallery-item">
+                    <video controls src="https://www.w3schools.com/html/mov_bbb.mp4" poster="https://placehold.co/400x200/222222/FFFFFF?text=Match+Highlights"></video>
+                    <div class="caption">Epic Match Highlights - Day 1</div>
+                </div>
+                <!-- Image 2 --><div class="gallery-item">
+                    <video controls src="https://www.w3schools.com/html/mov_bbb.mp4" poster="https://placehold.co/400x200/222222/FFFFFF?text=Match+Highlights"></video>
+                    <div class="caption">Meet the Top Players of the Tournament</div>
+                </div>
+                 <!-- Image 3 --><div class="gallery-item">
+                    <video controls src="https://www.w3schools.com/html/mov_bbb.mp4" poster="https://placehold.co/400x200/222222/FFFFFF?text=Match+Highlights"></video>
+                    <div class="caption">Team Force celebrates their victory!</div>
+                </div>
+                <!-- Image 4 --><div class="gallery-item">
+                    <video controls src="https://www.w3schools.com/html/mov_bbb.mp4" poster="https://placehold.co/400x200/222222/FFFFFF?text=Match+Highlights"></video>
+                    <div class="caption">Excited fans showing their support</div>
+                </div>
+                <!-- Image 5 --><div class="gallery-item">
+                    <video controls src="https://www.w3schools.com/html/mov_bbb.mp4" poster="https://placehold.co/400x200/222222/FFFFFF?text=Match+Highlights"></video>
+                    <div class="caption">Trophy Presentation to the Champions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section --><section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <a href="http://wa.me/233205153645"><p><i class="fab fa-whatsapp"></i> WhatsApp: 020 515 3645</p></a>
+                    <a href="mailto:sokolonash@gmail.com"><p><i class="fas fa-envelope"></i> Email: sokolonash@gmail.com</p></a>
+                    <p><i class="fas fa-map-marker-alt"></i> <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.400619196924!2d-2.5725976251854585!3d7.42083799258964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc5370482615b25%3A0x290a4887e1368846!2sSOKOLO%20FAMILY%20VENTURES!5e0!3m2!1sen!2sgh!4v1761482250397!5m2!1sen!2sgh" width="150" height="50" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+                    
+                    
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form action="https://formbold.com/s/9gBvM" method="POST">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Subject of your inquiry">
+
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" required placeholder="Your Message"></textarea>
+
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer --><footer class="footer">
+        <div class="container">
+            <div class="nav-logo">SOKOLO<span>GAMES</span></div>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#teams">Teams</a></li>
+                <li><a href="#fixtures">Fixtures</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>&copy; 2025 Sokolo Games. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav-links a, .mobile-nav-menu a, .btn-primary').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - document.querySelector('.navbar').offsetHeight, // Adjust for fixed navbar height
+                        behavior: 'smooth'
+                    });
+                }
+
+                // Close mobile menu if open
+                if (window.innerWidth <= 768) {
+                    const mobileMenu = document.querySelector('.mobile-nav-menu');
+                    if (mobileMenu.classList.contains('active')) {
+                        toggleMobileMenu();
+                    }
+                }
+
+                // Update active class for desktop nav
+                document.querySelectorAll('.nav-links a').forEach(link => {
+                    link.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.querySelector('.mobile-nav-menu');
+            mobileMenu.classList.toggle('active');
+            document.querySelector('.hamburger').classList.toggle('open');
+        }
+
+        // Hamburger icon animation
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            this.classList.toggle('open');
+        });
+
+        // Set active class on scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-menu a');
+            const navbarHeight = document.querySelector('.navbar').offsetHeight;
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - navbarHeight - 50; // Offset to activate link a bit earlier
+                const sectionBottom = sectionTop + section.offsetHeight;
+
+                if (window.scrollY >= sectionTop && window.scrollY < sectionBottom) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${section.id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                    mobileNavLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${section.id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+
+        // Initial active link setting (for when page loads at the top)
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.scrollY === 0) {
+                document.querySelector('.nav-links a[href="#home"]').classList.add('active');
+                document.querySelector('.mobile-nav-menu a[href="#home"]').classList.add('active');
+            }
+        });
+
+    </script>
+</body>
+</html>
